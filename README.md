@@ -140,20 +140,6 @@ outputs/
 
 This directory is ignored by Git so that logs, prediction CSVs, checkpoints, and intermediate artifacts are not committed accidentally.
 
-## Citation
-
-If you use DyRCoD in your research, please cite our manuscript:
-
-```bibtex
-@article{hu2026dyrcod,
-  title={DyRCoD: Dynamic Rewiring and Role--Community Decoupling for Cancer Driver Gene Prediction},
-  author={Hu, Shaobo and Zhao, Ning and Zhang, Chunlong},
-  journal={Briefings in Bioinformatics},
-  year={2026}
-}
-```
-
-The citation information will be updated after publication.
 
 ## License
 
